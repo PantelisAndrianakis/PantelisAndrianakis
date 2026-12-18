@@ -17,6 +17,7 @@ Six pins are not enough, so here goes everything...
 
 | Project | Language | What it is |
 |---|---|---|
+| [MemoryBridge](https://github.com/PantelisAndrianakis/MemoryBridge) | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white) | Enables 32-bit applications to manage more than 4 GB of memory. |
 | [Daedalus](https://github.com/PantelisAndrianakis/Daedalus) | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) | Coding Agent Harness for local AI models. |
 | [WeatherMan](https://github.com/PantelisAndrianakis/weatherman) | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) | A cartoon weather dashboard with local forecasts. |
 | [AutoUpdater](https://github.com/PantelisAndrianakis/AutoUpdater) | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white) | Game launcher and patching tools for Windows and Linux. |
